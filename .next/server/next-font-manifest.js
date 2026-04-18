@@ -1,0 +1,1 @@
+self.__NEXT_FONT_MANIFEST='{"pages":{},"app":{"/Users/beer/Documents/Vibe Coding/projects/rnd/01.Karimun Jawa/src/app/layout":["static/media/e4af272ccee01ff0-s.p.woff2","static/media/bde6cbdeb960505a-s.p.woff2"]},"appUsingSizeAdjust":true,"pagesUsingSizeAdjust":false}';
